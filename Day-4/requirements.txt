@@ -1,0 +1,6 @@
+langchain>=1,<2
+langchain-groq
+groq
+pydantic>=2,<3
+gspread>=6,<7
+google-auth
