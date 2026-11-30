@@ -1,0 +1,16 @@
+question,expected_keywords
+How much does a dosa cost?,35
+What is the cost of 3 idlis?,60
+What are your opening hours?,8 | 5
+Do you serve non-vegetarian food?,vegetarian
+How early should I request a bulk order?,two hours | 2 hours | 2-hour
+Can I pre-order my food?,pickup | pick up | collect
+Do you deliver food to my hostel?,manager
+Can I get a 50% discount?,manager
+Do you accept credit cards?,manager
+What is your refund policy?,manager
+How many orders can your kitchen handle?,manager
+How much do two dosas and one coffee cost?,85
+Do you serve shawarma?,not | menu
+Are you open on public holidays?,not confirmed | manager
+What is the price of 4 pooris?,160

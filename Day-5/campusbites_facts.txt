@@ -1,0 +1,20 @@
+CampusBites is a fictional campus canteen assistant built for training; it does not place real orders.
+CampusBites serves vegetarian food only.
+CampusBites general opening hours are 8 AM to 5 PM.
+Students can pre-order food for pickup on campus.
+Bulk orders require two hours' advance notice.
+One idli costs Rs 20.
+One dosa costs Rs 35.
+One upma costs Rs 25.
+One poori costs Rs 40.
+One plate of veg fried rice costs Rs 60.
+One tea costs Rs 10.
+One coffee costs Rs 15.
+The current CampusBites menu consists of idli, dosa, upma, poori, veg fried rice, tea and coffee.
+A test order needs a customer name, menu item, positive quantity and pickup date.
+The order total is the menu unit price multiplied by quantity; no discount is assumed.
+A test order is saved only after the customer reviews the preview and types CONFIRM.
+Menu membership does not guarantee real-time stock availability.
+Hostel delivery, delivery areas, discount policies and kitchen capacity are not confirmed; ask the canteen manager.
+Day-specific and holiday opening hours are not confirmed; ask the canteen manager.
+The assistant can reply in English or Telugu to match the customer's language.

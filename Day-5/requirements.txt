@@ -1,0 +1,9 @@
+langchain
+langchain-groq
+langgraph
+chromadb
+pydantic>=2
+gspread
+google-auth
+pandas
+sentence-transformers
