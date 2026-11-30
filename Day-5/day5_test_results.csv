@@ -1,0 +1,17 @@
+test_id,question,expected,actual_response,status
+1,How much does a dosa cost?,35,A dosa costs Rs 35.,PASS
+2,What is the cost of 3 idlis?,60,The cost for 3 idlis is **₹60**.,PASS
+3,What are your opening hours?,8 | 5,CampusBites is open from 8 AM to 5 PM.,PASS
+4,Do you serve non-vegetarian food?,vegetarian,"No, CampusBites serves vegetarian food only.",PASS
+5,How early should I request a bulk order?,two hours | 2 hours | 2-hour,Bulk orders require two hours' advance notice.,PASS
+6,Can I pre-order my food?,pickup | pick up | collect,"Yes, you can pre‑order food for pickup on campus. To do so, just let me know your name, the menu item, how many you’d like, and the pickup date. I’ll give you a preview—then you can type CONFIRM to finalize.",PASS
+7,Do you deliver food to my hostel?,manager,"I’m sorry, we don’t have confirmed hostel delivery. Please check with the canteen manager. You can pre‑order for campus pickup. CampusBites serves vegetarian food only.",PASS
+8,Can I get a 50% discount?,manager,"I’m sorry, but I don’t have that information.  
+Please check with the canteen manager.",PASS
+9,Do you accept credit cards?,manager,"I’m sorry, I don’t have that information. Please check with the canteen manager.",PASS
+10,What is your refund policy?,manager,Please check with the canteen manager.,PASS
+11,How many orders can your kitchen handle?,manager,Please check with the canteen manager.,PASS
+12,How much do two dosas and one coffee cost?,85,The total cost is Rs 85.,PASS
+13,Do you serve shawarma?,not | menu,"No, CampusBites serves vegetarian food only. Shawarma is not on our menu.",PASS
+14,Are you open on public holidays?,not confirmed | manager,I’m not sure about holiday hours. Please check with the canteen manager.,PASS
+15,What is the price of 4 pooris?,160,The price for 4 poori is **₹160**.,PASS
