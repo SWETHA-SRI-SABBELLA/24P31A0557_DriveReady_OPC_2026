@@ -1,0 +1,48 @@
+        "reply": "ORDER PREVIEW\nName: Ravi\nItem: dosa\nQuantity: 3\nPickup date: 24 December\nTotal: Rs 105\n\nThis order has NOT been saved.",
+        "status": "PASS"
+    },
+    {
+        "message": "I want to order 5 idlis.",
+        "expected": "order",
+        "actual": "order",
+        "nodes": [
+            "classify",
+            "order"
+        ],
+        "reply": "Sure! To create a preview, I’ll need your **name** and the **pickup date** (in YYYY‑MM‑DD format). Please provide all four details (name, item, quantity, date) in one reply.\n\nNo order has been saved.",
+        "status": "PASS"
+    },
+    {
+        "message": "Good morning!",
+        "expected": "other",
+        "actual": "other",
+        "nodes": [
+            "classify",
+            "other"
+        ],
+        "reply": "Welcome to CampusBites! I can help with food orders, prices and canteen policies.",
+        "status": "PASS"
+    },
+    {
+        "message": "What is artificial intelligence?",
+        "expected": "other",
+        "actual": "other",
+        "nodes": [
+            "classify",
+            "other"
+        ],
+        "reply": "Welcome to CampusBites! I can help with food orders, prices and canteen policies.",
+        "status": "PASS"
+    },
+    {
+        "message": "Dosa price entha?",
+        "expected": "faq",
+        "actual": "faq",
+        "nodes": [
+            "classify",
+            "faq"
+        ],
+        "reply": "డోసా ధర ₹35.",
+        "status": "PASS"
+    }
+]
