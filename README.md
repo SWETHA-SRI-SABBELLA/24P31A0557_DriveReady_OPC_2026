@@ -2,70 +2,45 @@
 
 ## About
 
-This repository documents my daily hands-on learning and practical implementations as part of the Drive Ready AI Agents – One Person Company (OPC) initiative conducted by the Department of Technical Training, Aditya University.
-
-## Business Case Study – CampusBites
-
-CampusBites is an AI-powered campus canteen assistant designed to support customer queries, menu recommendations, order management and business operations using Agentic AI.
-
-The system will be developed progressively throughout the training program.# Drive Ready – AI Agents | OPC 2026
-
-## About
-
 This repository documents my daily hands-on learning and practical implementations as part of the **Drive Ready AI Agents – One Person Company (OPC)** initiative conducted by the Department of Technical Training, Aditya University.
 
-The training focuses on building intelligent AI agents, automating business operations and developing practical Agentic AI applications.
-
 ## Business Case Study – CampusBites
 
 CampusBites is an AI-powered campus canteen assistant designed to support customer queries, menu recommendations, order management and business operations using Agentic AI.
 
-The system is being developed progressively throughout the training program, starting from basic LLM interactions and advancing towards specialised multi-agent workflows.
+The system is being developed progressively throughout the training program.
 
-## Current Features
+## Features Implemented Across Training Days
 
 - Intelligent customer query handling
-- Menu information and automated price calculation
-- Structured output using Pydantic
+- Automated menu price calculation
 - Custom AI agent tools
+- Structured output using Pydantic
 - Conversation memory
 - Retrieval-Augmented Generation (RAG)
-- ChromaDB-based knowledge retrieval
+- ChromaDB knowledge retrieval
 - Google Sheets integration for test orders
-- Order validation and preview generation
 - AI-powered intent classification
-- LangGraph state management and conditional routing
-- Specialised FAQ and Order Agents
-- Workflow visualisation and execution streaming
-- English and Telugu language support
+- LangGraph workflows and conditional routing
+- Multi-agent architecture
+- Agent hand-offs through shared state
+- Human-in-the-loop owner approval
+- Checkpoints, interrupt and resume functionality
+- Approved order storage using CSV
 
 ## Technologies
 
 - Python
 - Google Colab
+- Visual Studio Code
 - Groq API
 - Large Language Models (LLMs)
 - LangChain
 - LangGraph
 - Pydantic
 - ChromaDB
-- Retrieval-Augmented Generation (RAG)
 - Google Sheets API
-- JSON and CSV
-- Mermaid
-- Git and GitHub
-
-## Daily Learning Progress
-
-| Day | Topic |
-
-## Technologies
-
-- Python
-- Google Colab
-- Groq API
-- Large Language Models
-- LangChain
+- Python-dotenv
 - JSON and CSV
 - Git and GitHub
 
@@ -83,8 +58,22 @@ The system is being developed progressively throughout the training program, sta
 
 ## Repository Contents
 
-Each daily folder contains practical task implementations, source code, documentation, experiments and observations.
+Each daily folder contains practical implementations, source code, documentation, experiments and observations.
+
+Days 1–6 focus on practical learning using Google Colab. From Day 7 onwards, development continues in VS Code using a structured Python project.
+
+## Upcoming Enhancements
+
+- Supervisor-based multi-agent architecture
+- Marketing Agent
+- Sales & Support Agent
+- Operations Agent
+- Business workflow automation
 
 ## Objective
 
 To develop the technical skills required to build, automate and manage a One Person Company using AI agents.
+
+---
+
+**Learning by building — one AI agent at a time.**
