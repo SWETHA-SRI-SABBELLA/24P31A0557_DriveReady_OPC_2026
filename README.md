@@ -76,6 +76,10 @@ The system is being developed progressively throughout the training program, sta
 | Day 1 | LLM Fundamentals and API Calls | Completed |
 | Day 2 | Prompts, Memory and Python | Completed |
 | Day 3 | Introduction to AI Agents and LangChain | Completed |
+| Day 4 | Custom Tools, Structured Outputs and Google Sheets Integration | Completed |
+| Day 5 | Conversation Memory and Retrieval-Augmented Generation (RAG) | Completed |
+| Day 6 | Workflows, Planning, LangGraph and Multi-Agent Routing | Completed |
+| Day 7 | VS Code, Agent Hand-offs, Checkpoints and Human-in-the-Loop Approval | Completed |
 
 ## Repository Contents
 
