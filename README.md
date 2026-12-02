@@ -55,7 +55,7 @@ The system is being developed progressively throughout the training program.
 | Day 5 | Conversation Memory and Retrieval-Augmented Generation (RAG) | Completed |
 | Day 6 | Workflows, Planning, LangGraph and Multi-Agent Routing | Completed |
 | Day 7 | VS Code, Agent Hand-offs, Checkpoints and Human-in-the-Loop Approval | Completed |
-
+| Day 8 | An AI Workforce with a Supervisor | Completed |
 ## Repository Contents
 
 Each daily folder contains practical implementations, source code, documentation, experiments and observations.
