@@ -1,0 +1,8 @@
+# Day 8 additions/dependencies for the CampusBites training prototype
+python-dotenv
+langchain
+langchain-groq
+langgraph
+chromadb
+pydantic
+typing-extensions
